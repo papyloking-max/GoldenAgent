@@ -1,0 +1,38 @@
+# Gradle
+.gradle
+/build
+*/build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild
+.cxx
+*.so
+# IDE
+.idea/
+*.iml
+*.hprof
+.DS_Store
+.vscode/
+*.swp
+# Keys
+secure_prefs.xml
+google-services.json
+keystore.properties
+signing.properties
+# sandbox build artifacts (do not commit)
+GoldenAgent-debug.apk
+
+# sandbox build backups
+*.full
+*.full2
+*.bak
+GoldenAgent-*.apk
+GoldenAgent-*.aab
